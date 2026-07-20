@@ -8,7 +8,10 @@ from pathlib import Path
 def get_required_env(name: str) -> str:
     value = os.getenv(name)
     if not value:
-        raise RuntimeError(f"Missing required environment variable: {name}")
+        raise RuntimeError(
+            f"Missing required environment variable: {name}. "
+            "Add it in GitHub repository secrets or as an environment variable."
+        )
     return value
 
 
@@ -59,11 +62,15 @@ def attach_resume(message: EmailMessage) -> None:
 
 
 def main() -> None:
-    smtp_host = get_required_env("SMTP_HOST")
-    smtp_port = int(os.getenv("SMTP_PORT", "587"))
-    smtp_username = get_required_env("SMTP_USERNAME")
-    smtp_password = get_required_env("SMTP_PASSWORD")
-    from_email = get_required_env("FROM_EMAIL")
+    try:
+        smtp_host = get_required_env("SMTP_HOST")
+        smtp_port = int(os.getenv("SMTP_PORT", "587"))
+        smtp_username = get_required_env("SMTP_USERNAME")
+        smtp_password = get_required_env("SMTP_PASSWORD")
+        from_email = get_required_env("FROM_EMAIL")
+    except RuntimeError as exc:
+        print(str(exc))
+        raise SystemExit(1) from exc
 
     recipients = load_recipients()
     if not recipients:
