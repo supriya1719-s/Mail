@@ -1,0 +1,56 @@
+Supriya Singh
++91-7398267176 | singhsupriya1719@gmail.com | LinkedIn: https://www.linkedin.com/in/supriya-singh-b7585a1b6/
+Pune, Maharashtra, India
+
+Professional Summary
+Site Reliability Engineer with 1.8 years of experience at Equifax, specializing in supporting reliable and scalable systems. A motivated professional with a strong learning mindset, eager to adopt new technologies and enhance system reliability and performance.
+
+Technical Skills
+Cloud Technologies: Google Cloud Platform (GCP)
+Container Technologies: Kubernetes (K8s), Docker
+Infrastructure as Code (IaC): Terraform
+CI/CD Tools: Jenkins, GitLab CI/CD
+Monitoring & Logging: Datadog, Grafana, Splunk, ChaosSearch
+Programming & Scripting: Python, Shell Scripting, SQL, YAML
+Version Control: Git, GitHub
+Project Management: Jira, ServiceNow, Confluence, Change Management
+API & Testing: SoapUI
+Other Tools: Bruno
+Operating Systems: Linux
+Databases: SQL
+
+Professional Experience
+Equifax Inc.
+Site Reliability Engineer
+July 2024 – Present | Pune, Maharashtra, India
+
+- Orchestrated end-to-end cloud migration from legacy infrastructure to GCP with zero critical downtime and 99.9% availability.
+- Designed and deployed monitoring, logging, and alerting architecture, reducing MTTD by 40% and MTTR by 35%.
+- Engineered rollback mechanisms and disaster recovery processes, decreasing manual intervention by 60% and accelerating incident response time by 50%.
+- Collaborated with teams to establish SRE best practices, boosting overall system reliability by 35%.
+- Built and maintained CI/CD pipelines using Jenkins and GitLab CI/CD, increasing release efficiency by 30% and cutting deployment time by 45%.
+- Performed performance tuning, resulting in a 25% increase in application speed and better resource utilization.
+- Participated in 24/7 on-call rotation, providing incident response support and resolving critical incidents.
+- Leveraged IaC practices using Terraform, increasing consistency by 50% and cutting provisioning time by 40%.
+- Conducted post-incident reviews, executing corrective actions that reduced recurring incidents by 45%.
+- Managed containerized applications with Kubernetes and Docker, optimizing resource management and rolling updates.
+- Streamlined operational tasks using Python and Bash scripting, reducing manual effort by 70%.
+- Enforced security best practices across cloud infrastructure.
+
+Enterprise Cloud Migration – Fraud Detection Platform
+Role: Site Reliability Engineer
+
+- Spearheaded migration of fraud detection microservices to GCP, maintaining 99.9% uptime.
+- Architected cloud-native infrastructure with high availability and disaster recovery capabilities.
+- Developed data validation pipelines ensuring 100% data accuracy during transition.
+- Created real-time monitoring dashboards, cutting MTTR by 50%.
+- Executed post-migration performance analysis, achieving a 30% reduction in processing time.
+- Optimized billing data processing workflows, cutting processing time by 65%.
+
+Certifications
+Google Cloud Certified Associate Cloud Engineer – Google Cloud Platform (September 2024 – September 2027)
+
+Education
+Chitkara University | August 2020 – May 2024
+Bachelor of Technology in Computer Science and Engineering | Punjab, India
+CGPA: 9.0 / 10.0
