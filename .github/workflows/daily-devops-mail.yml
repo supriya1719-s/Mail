@@ -20,11 +20,11 @@ jobs:
 
       - name: Send daily email
         env:
-          SMTP_HOST: ${{ secrets.SMTP_HOST }}
-          SMTP_PORT: ${{ secrets.SMTP_PORT }}
-          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
-          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
-          FROM_EMAIL: ${{ secrets.FROM_EMAIL }}
+          SMTP_HOST: smtp.gmail.com
+          SMTP_PORT: 587
+          SMTP_USERNAME: singhsupriya719@gmail.com
+          SMTP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          FROM_EMAIL: singhsupriya719@gmail.com
           RECIPIENTS: ${{ secrets.RECIPIENTS }}
           RECIPIENTS_FILE: data/recipients.txt
           RESUME_PATH: resume/Supriya_Singh_Resume.pdf
