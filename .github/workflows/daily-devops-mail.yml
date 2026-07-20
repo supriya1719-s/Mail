@@ -23,7 +23,7 @@ jobs:
           SMTP_HOST: smtp.gmail.com
           SMTP_PORT: 587
           SMTP_USERNAME: singhsupriya719@gmail.com
-          SMTP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SMTP_PASSWORD: ${{ secrets.Supriya@17 }}
           FROM_EMAIL: singhsupriya719@gmail.com
           RECIPIENTS: ${{ secrets.RECIPIENTS }}
           RECIPIENTS_FILE: data/recipients.txt
